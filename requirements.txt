@@ -1,0 +1,59 @@
+
+# Core LangChain
+langchain
+langchain-core
+langchain-classic
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-experimental
+
+# Document Loaders
+pypdf
+pymupdf
+python-docx
+beautifulsoup4
+requests
+unstructured
+langchain-unstructured
+
+# Embeddings
+sentence-transformers
+transformers
+huggingface-hub
+tiktoken
+
+# Vector Stores / Databases
+langchain-chroma
+chromadb
+faiss-cpu
+qdrant-client
+langchain-qdrant
+langchain-pinecone
+pinecone-client
+
+# LLM Integrations
+langchain-huggingface
+langchain-ollama
+langchain-google-genai
+langchain-anthropic
+langchain-groq
+langchain-cohere
+
+# Retrievers / Search
+wikipedia
+ddgs
+duckduckgo-search
+rank-bm25
+tavily-python
+langchain-tavily
+
+# Other Dependencies
+pydantic
+python-dotenv
+numpy
+pandas
+sqlalchemy
+
+# OpenAI
+openai
